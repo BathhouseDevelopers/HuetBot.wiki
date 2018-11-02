@@ -18,3 +18,7 @@ Files are stored in DropBox in subfolders corresponding to .nextFile([subFolder 
 Files for Telki and Mems have names "[N].jpg" case sensitive, [N] w/o 0-prefix, starting from 1.jpg
 ## Settings
 Settings are stored in Heroku MongoDB, collection "Settings"
+
+## deployment
+
+App is being deployed from GitHub>Master to Heroku in Heroku admin console
